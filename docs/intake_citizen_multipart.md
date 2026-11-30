@@ -122,7 +122,7 @@ both births before and from 2000). Otherwise a 422 is returned.
 ### Subject for eBox message (required)
 Each Intake request must contain at least one localised subject.
 
-If multiple localisations are provided, only the first one present is sent, in this order: NL > FR > DE
+Every localisation provided is sent. A subject in any other language, such as English, is ignored.
 
 | Key        | Description               | Required                                 | Type   | Default |
 |------------|---------------------------|------------------------------------------|--------|---------|
